@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hack Assembler  --  Nand to Tetris capstone, Part B
-K = 52   ->   K mod 3 = 1   ->   extra feature: for a wrong line, print a clear
+K = 64   ->   K mod 3 = 1   ->   extra feature: for a wrong line, print a clear
 message with the line number ("Line 7: invalid instruction ...") instead of crashing.
 
 Usage:   python assembler.py Prog.asm [Prog.hack]

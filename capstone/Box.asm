@@ -1,9 +1,9 @@
-// Box.asm   (K = 52)
+// Box.asm   (K = 64)
 // While any key is pressed -> black box; key released -> box disappears.
 //
-// Box position : starts at row K = 52, 20 rows tall
-// Box width    : 16 * ((52 mod 4) + 1) = 16 pixels = 1 word, at the left edge
-// First word   : SCREEN + 32*52 = 16384 + 1664 = 18048   (rows 52 ... 71)
+// Box position : starts at row K = 64, 20 rows tall
+// Box width    : 16 * ((64 mod 4) + 1) = 16 pixels = 1 word, at the left edge
+// First word   : SCREEN + 32*64 = 16384 + 2048 = 18432   (rows 64 ... 83)
 
 (LOOP)
     @KBD
@@ -23,7 +23,7 @@
 (PAINT)
     @SCREEN
     D=A
-    @1664           // 32 * 52  (row 52)   <- change this to move the box
+    @2048           // 32 * 64  (row 64)   <- change this to move the box
     D=D+A
     @addr           // addr = address of first word of the box
     M=D
