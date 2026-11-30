@@ -1,6 +1,6 @@
 # Nand to Tetris - Capstone (Make the Computer Draw a Box)
 
-**Roll no. ending in 52  ->  K = 52**
+**Roll no. ending in 64  ->  K = 64**
 
 | Item | Value |
 |---|---|
